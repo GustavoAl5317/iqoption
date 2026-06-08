@@ -1,0 +1,16 @@
+data,hora,ativo,sinal,valor,resultado,win_valor,banca_apos,rsi,bollinger,macd,adx,regime,padrao_vela,fibonacci,soros_nivel,sessao
+2026-06-08,13:08:15,GBPUSD-OTC,call,10.0,PERDEU,-10.0,50,,,call,41.1,tendencia,,,0,Overlap LDN/NY
+2026-06-08,13:23:03,EURAUD-OTC,call,18.2,GANHOU,8.6,58.6,,,call,21.9,tendencia,call,call,1,Overlap LDN/NY
+2026-06-08,13:35:16,AUDCAD-OTC,call,10.0,PERDEU,-18.2,40.4,,,call,22.5,tendencia,call,call,0,Overlap LDN/NY
+2026-06-08,14:17:34,USDCHF-OTC,put,18.2,GANHOU,8.6,49,,,put,40.9,tendencia,,,1,Nova York
+2026-06-08,14:24:17,GBPUSD-OTC,call,33.12,GANHOU,15.65,64.65,,,call,37.3,tendencia,call,,2,Nova York
+2026-06-08,15:01:00,USDCHF-OTC,put,10.0,GANHOU,28.48,93.13,,,put,39.2,tendencia,,,0,Nova York
+2026-06-08,15:15:18,AUDUSD-OTC,put,10.0,PERDEU,-10.0,83.13,,,put,40.9,tendencia,,,0,Nova York
+2026-06-08,15:23:00,GBPJPY-OTC,call,18.2,GANHOU,8.6,91.73,,,call,33.7,tendencia,,,1,Nova York
+2026-06-08,15:29:25,AUDUSD-OTC,put,10.0,PERDEU,-18.2,73.53,,,put,53.2,tendencia,put,,0,Nova York
+2026-06-08,16:05:14,NZDJPY-OTC,put,18.2,GANHOU,8.6,69.53,,,put,44.4,tendencia,,,1,Nova York
+2026-06-08,16:17:05,GBPJPY-OTC,call,33.12,GANHOU,15.65,85.18,,,call,51.3,tendencia,,,2,Nova York
+2026-06-08,16:24:23,USDCHF-OTC,call,10.0,GANHOU,28.48,113.66,,,call,36.0,tendencia,,,0,Nova York
+2026-06-08,17:17:05,EURAUD-OTC,put,18.2,GANHOU,8.6,122.26,,,put,46.9,tendencia,put,,1,Nova York
+2026-06-08,17:35:16,EURGBP-OTC,put,33.12,GANHOU,15.65,137.91,,,put,35.6,tendencia,put,,2,Nova York
+2026-06-08,17:40:00,CADCHF-OTC,put,10.0,PERDEU,-33.12,104.79,,,put,42.7,tendencia,,,0,Nova York

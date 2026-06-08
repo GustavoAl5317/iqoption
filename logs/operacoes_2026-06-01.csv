@@ -1,0 +1,7 @@
+data,hora,ativo,sinal,valor,resultado,win_valor,banca_apos,rsi,bollinger,macd,adx,regime,padrao_vela,fibonacci,soros_nivel,sessao
+2026-06-01,10:40:03,EURCAD,call,16.38,GANHOU,7.83,67.83,,,call,38.5,tendencia,call,,1,Overlap LDN/NY
+2026-06-01,11:25:30,AUDCAD-OTC,put,9.0,PERDEU,-9.0,58.83,,,put,36.7,tendencia,put,,0,Overlap LDN/NY
+2026-06-01,11:38:13,EURUSD-OTC,call,9.0,GANHOU,7.83,66.66,,,call,36.5,tendencia,,,0,Overlap LDN/NY
+2026-06-01,11:49:24,EURJPY-OTC,call,9.0,PERDEU,-9.0,57.66,,,call,42.9,tendencia,,,0,Overlap LDN/NY
+2026-06-01,12:00:23,GBPCAD-OTC,call,9.0,GANHOU,7.83,65.49,,,call,41.0,tendencia,,,0,Overlap LDN/NY
+2026-06-01,12:16:36,AUDUSD-OTC,call,9.0,PERDEU,-9.0,59.7,,,call,36.6,tendencia,,,0,Overlap LDN/NY

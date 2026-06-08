@@ -1,0 +1,47 @@
+data,hora,ativo,sinal,valor,resultado,win_valor,banca_apos,rsi,bollinger,macd,adx,regime,padrao_vela,soros_nivel,sessao
+2026-05-29,00:03:01,EURUSD-OTC,call,10.0,GANHOU,8.5,69.3,,,,35.6,tendencia,call,1,Asia
+2026-05-29,00:06:00,GBPUSD,call,18.2,PERDEU,-18.2,51.1,,,call,37.4,tendencia,,0,Asia
+2026-05-29,00:25:01,GBPUSD,put,18.2,GANHOU,8.5,49.9,,,,37.5,tendencia,put,1,Asia
+2026-05-29,00:30:01,USDCAD,call,18.2,GANHOU,8.5,58.4,,,call,37.4,tendencia,,1,Asia
+2026-05-29,00:41:01,EURUSD,call,10.0,PERDEU,-18.2,40.2,call,call,,32.4,tendencia,,0,Asia
+2026-05-29,00:47:01,USDCHF,call,18.2,GANHOU,8.5,48.7,,,,36.7,tendencia,call,1,Asia
+2026-05-29,00:59:01,EURUSD-OTC,put,10.0,PERDEU,-10.0,38.7,put,put,,33.9,tendencia,,0,Asia
+2026-05-29,01:03:00,GBPUSD,put,18.2,GANHOU,8.5,47.2,put,put,,27.4,tendencia,,1,Asia
+2026-05-29,01:09:00,CADJPY,put,33.12,GANHOU,15.47,62.67,put,,,38.4,tendencia,put,2,Asia
+2026-05-29,09:10:01,AUDJPY,call,18.2,GANHOU,8.6,71.27,,,call,39.1,tendencia,,1,Nova York
+2026-05-29,09:36:01,USDCAD,put,33.12,GANHOU,15.65,86.92,put,,,37.3,tendencia,put,2,Nova York
+2026-05-29,09:51:29,USDCAD,put,18.2,GANHOU,8.6,95.52,put,put,,28.6,tendencia,,1,Nova York
+2026-05-29,10:07:01,GBPJPY-OTC,put,18.2,GANHOU,8.6,104.12,put,put,,23.6,lateral,put,1,Nova York
+2026-05-29,10:18:01,AUDUSD,put,10.0,PERDEU,-18.2,85.92,put,,,41.2,tendencia,put,0,Overlap LDN/NY
+2026-05-29,11:33:05,CADJPY-OTC,put,10.0,PERDEU,-10.0,81.01,,,,40.7,tendencia,put,0,Overlap LDN/NY
+2026-05-29,11:38:01,EURUSD-OTC,call,10.0,PERDEU,-10.0,59.17,,,call,28.3,tendencia,call,0,Overlap LDN/NY
+2026-05-29,11:46:14,AUDCAD-OTC,put,10.0,PERDEU,0.0,69.35,,,put,49.3,tendencia,,0,Overlap LDN/NY
+2026-05-29,11:53:01,GBPAUD-OTC,call,10.0,PERDEU,-10.0,59.35,call,call,,18.2,lateral,,0,Overlap LDN/NY
+2026-05-29,11:57:02,USDCAD,call,10.0,PERDEU,-10.0,49.35,call,call,,28.4,tendencia,,0,Overlap LDN/NY
+2026-05-29,12:02:06,AUDUSD-OTC,put,10.0,GANHOU,8.6,57.95,put,,,17.2,lateral,put,0,Overlap LDN/NY
+2026-05-29,12:05:02,EURJPY,call,18.2,GANHOU,8.7,66.65,,,call,36.7,tendencia,,1,Overlap LDN/NY
+2026-05-29,12:29:19,GBPUSD,call,10.0,PERDEU,-10.0,56.65,,,,43.1,tendencia,call,0,Overlap LDN/NY
+2026-05-29,12:32:06,GBPUSD,call,10.0,PERDEU,-10.0,46.65,,,call,39.9,tendencia,call,0,Overlap LDN/NY
+2026-05-29,12:41:16,USDCHF-OTC,call,15.0,GANHOU,13.05,59.7,call,call,,20.6,lateral,,0,Overlap LDN/NY
+2026-05-29,12:44:29,CADJPY,put,27.3,GANHOU,12.9,72.6,put,,put,28.5,tendencia,,1,Overlap LDN/NY
+2026-05-29,12:49:01,CADJPY-OTC,put,15.0,GANHOU,12.9,85.5,,,,47.4,tendencia,put,0,Overlap LDN/NY
+2026-05-29,12:53:04,USDCAD-OTC,call,15.0,PERDEU,-15.0,70.5,call,call,,20.2,lateral,,0,Overlap LDN/NY
+2026-05-29,13:03:15,CADJPY,call,12.0,PERDEU,-12.0,58.5,call,call,,20.8,lateral,,0,Overlap LDN/NY
+2026-05-29,13:10:01,AUDCHF-OTC,put,12.0,PERDEU,-12.0,46.5,,,,39.4,tendencia,put,0,Overlap LDN/NY
+2026-05-29,13:14:36,USDCHF,call,21.84,GANHOU,10.44,56.94,,,call,17.8,lateral,call,1,Overlap LDN/NY
+2026-05-29,13:19:01,USDCAD,put,12.0,PERDEU,-21.84,35.1,,,put,29.5,tendencia,put,0,Overlap LDN/NY
+2026-05-29,13:26:17,GBPJPY,put,12.0,PERDEU,-12.0,53.2,,,put,18.8,lateral,put,0,Overlap LDN/NY
+2026-05-29,13:45:25,EURCHF-OTC,put,12.0,GANHOU,10.32,57.12,put,,put,48.4,tendencia,,0,Overlap LDN/NY
+2026-05-29,14:52:10,CADJPY-OTC,put,2.0,PERDEU,-2.0,65.2,,,put,36.4,tendencia,put,0,Nova York
+2026-05-29,14:57:36,CADJPY,call,16.38,GANHOU,7.74,72.94,,,call,27.0,tendencia,call,1,Nova York
+2026-05-29,15:02:01,GBPJPY,call,16.38,GANHOU,7.74,80.68,,,call,27.9,tendencia,call,1,Nova York
+2026-05-29,15:07:03,AUDCAD,call,9.0,PERDEU,-9.0,71.68,,,call,45.5,tendencia,call,0,Nova York
+2026-05-29,15:18:01,NZDCHF,put,9.0,PERDEU,-9.0,72.72,,,put,28.4,tendencia,put,0,Nova York
+2026-05-29,15:28:01,EURUSD-OTC,put,9.0,PERDEU,-9.0,63.72,,,put,28.5,tendencia,put,0,Nova York
+2026-05-29,15:52:01,AUDCHF,put,9.0,PERDEU,-9.0,79.08,,,put,34.7,tendencia,put,0,Nova York
+2026-05-29,16:05:13,USDCAD,put,9.0,PERDEU,-9.0,70.08,,,put,30.0,tendencia,put,0,Nova York
+2026-05-29,16:21:07,CADCHF,call,16.38,GANHOU,7.74,77.82,,,call,38.2,tendencia,call,1,Nova York
+2026-05-29,16:57:01,GBPUSD,put,9.0,PERDEU,-16.38,79.66,,,put,25.8,tendencia,put,0,Nova York
+2026-05-29,17:08:12,EURAUD-OTC,put,9.0,PERDEU,-9.0,66.72,,,put,25.7,tendencia,put,0,Nova York
+2026-05-29,17:12:00,CHFJPY,call,16.38,GANHOU,7.74,74.46,,,call,37.2,tendencia,call,1,Nova York
+2026-05-29,17:50:01,EURCHF,call,16.38,GANHOU,7.74,64.92,,,call,28.5,tendencia,call,1,Nova York

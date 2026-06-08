@@ -1,0 +1,6 @@
+git+https://github.com/Lu-Yi-Hsun/iqoptionapi.git
+pandas>=2.0.0
+pandas_ta>=0.3.14b
+numpy>=1.24.0
+python-dotenv>=1.0.0
+colorama>=0.4.6

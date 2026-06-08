@@ -1,0 +1,8 @@
+data,hora,ativo,sinal,valor,resultado,win_valor,banca_apos,rsi,bollinger,macd,adx,regime,padrao_vela,fibonacci,soros_nivel,sessao
+2026-06-06,04:43:17,GBPCAD-OTC,put,18.2,GANHOU,8.6,88.6,,,put,33.2,tendencia,put,,1,Londres
+2026-06-06,04:50:03,EURUSD-OTC,call,33.12,GANHOU,15.65,104.25,,,call,34.3,tendencia,,,2,Londres
+2026-06-06,04:56:59,AUDJPY-OTC,put,10.0,PERDEU,-33.12,71.13,,,put,36.7,tendencia,,,0,Londres
+2026-06-06,09:45:01,GBPJPY-OTC,put,18.2,GANHOU,8.7,104.31,,,put,34.5,tendencia,,,1,Nova York
+2026-06-06,09:50:09,NZDJPY-OTC,call,10.0,PERDEU,-18.2,86.11,,,call,30.1,tendencia,,,0,Nova York
+2026-06-06,10:10:14,USDCAD-OTC,call,10.0,PERDEU,-10.0,70.51,,,call,34.2,tendencia,,,0,Overlap LDN/NY
+2026-06-06,10:33:00,EURUSD-OTC,put,18.2,GANHOU,8.7,88.72,,,put,49.8,tendencia,,,1,Overlap LDN/NY
